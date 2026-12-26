@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "meta": {
-    "updatedAt": "2026-12-25T11:38:54+09:00",
+    "updatedAt": "2026-12-26T11:26:21+09:00",
     "week": "2026-W52",
     "timezone": "Asia/Seoul",
     "dataStatus": "partial-plus",
@@ -195,7 +195,7 @@
       "leadingStatus": "neutral",
       "coincidentStatus": "positive",
       "laggingStatus": "neutral",
-      "summary": "dollar_index_proxy: 106.064 / wti_oil: 80.93 / copper_price: 5.5135 / gold_price_proxy: 3646.7",
+      "summary": "dollar_index_proxy: 106.06 / wti_oil: 80.93 / copper_price: 5.455 / gold_price_proxy: 3646.7",
       "interpretation": "달러·WTI·구리·금은 유동성, 인플레이션 압력, 경기 수요, 헤지 수요를 함께 보여줍니다.",
       "action": "달러 강세와 유가 급등이 동시에 나타나면 위험자산 추격을 제한하고, 구리 강세와 달러 안정이 함께 나타나면 경기민감 섹터를 관찰합니다.",
       "keyIndicators": [
@@ -460,7 +460,7 @@
       "marketReaction": "일시적 데이터 소스 오류일 수 있으므로, 숫자는 참고하되 최신성은 낮게 봅니다.",
       "action": "다음 자동 업데이트에서 복구되는지 확인하고, 필요한 경우 원천 데이터를 직접 확인합니다.",
       "statusNote": "source-error",
-      "sourceErrorAt": "2026-12-25",
+      "sourceErrorAt": "2026-12-26",
       "sourceErrorMessage": "FactSet beat rate 자동 수집 실패: https://www.factset.com/earningsinsight: 'utf-8' codec can't decode byte 0xb5 in position 11: invalid start byte | https://insight.factset.com/topic/earnings: FactSet EPS/Revenue beat rate 숫자를 파싱하지 못했습니다."
     },
     {
@@ -492,7 +492,7 @@
       "marketReaction": "일시적 데이터 소스 오류일 수 있으므로, 숫자는 참고하되 최신성은 낮게 봅니다.",
       "action": "다음 자동 업데이트에서 복구되는지 확인하고, 필요한 경우 원천 데이터를 직접 확인합니다.",
       "statusNote": "source-error",
-      "sourceErrorAt": "2026-12-25",
+      "sourceErrorAt": "2026-12-26",
       "sourceErrorMessage": "FactSet beat rate 자동 수집 실패: https://www.factset.com/earningsinsight: 'utf-8' codec can't decode byte 0xb5 in position 11: invalid start byte | https://insight.factset.com/topic/earnings: FactSet EPS/Revenue beat rate 숫자를 파싱하지 못했습니다."
     },
     {
@@ -712,7 +712,7 @@
       "marketReaction": "일시적 데이터 소스 오류일 수 있으므로, 숫자는 참고하되 최신성은 낮게 봅니다.",
       "action": "다음 자동 업데이트에서 복구되는지 확인하고, 필요한 경우 원천 데이터를 직접 확인합니다.",
       "statusNote": "source-error",
-      "sourceErrorAt": "2026-12-25",
+      "sourceErrorAt": "2026-12-26",
       "sourceErrorMessage": "FRED recent ICSA: 데이터 호출 실패: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA&cosd=2024-01-01. 마지막 오류: The read operation timed out | DOL ETA 539 Raw CSV proxy: 데이터 호출 실패: https://oui.doleta.gov/unemploy/csv/ar539.csv. 마지막 오류: HTTP Error 403: Forbidden"
     },
     {
@@ -826,7 +826,7 @@
       "currentValue": 55.4,
       "previousValue": 55.5,
       "unit": "index",
-      "actualDate": "2026-12-25",
+      "actualDate": "2026-12-26",
       "direction": "down",
       "change": -0.1,
       "changePercent": -0.18,
@@ -872,7 +872,7 @@
       "marketReaction": "일시적 데이터 소스 오류일 수 있으므로, 숫자는 참고하되 최신성은 낮게 봅니다.",
       "action": "다음 자동 업데이트에서 복구되는지 확인하고, 필요한 경우 원천 데이터를 직접 확인합니다.",
       "statusNote": "source-error",
-      "sourceErrorAt": "2026-12-25",
+      "sourceErrorAt": "2026-12-26",
       "sourceErrorMessage": "FRED recent RSXFS YoY: 데이터 호출 실패: https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSXFS&cosd=2022-01-01. 마지막 오류: The read operation timed out | Census Retail Sales Release Page YoY proxy: Census retail sales release page에서 YoY 값을 찾지 못했습니다. MoM 숫자와 혼동하지 않도록 파싱을 중단했습니다."
     },
     {
@@ -1103,12 +1103,12 @@
       "source": "Yahoo Finance Dollar Index",
       "sourceSeries": "DX-Y.NYB",
       "sourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d",
-      "currentValue": 106.064,
+      "currentValue": 106.06,
       "previousValue": 106.37,
       "unit": "index",
       "actualDate": "2026-12-24",
       "direction": "down",
-      "change": -0.306,
+      "change": -0.31,
       "changePercent": -0.29,
       "signal": "negative",
       "score": -1,
@@ -1163,20 +1163,20 @@
       "source": "Yahoo Finance Copper Futures",
       "sourceSeries": "HG=F",
       "sourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?range=1mo&interval=1d",
-      "currentValue": 5.5135,
+      "currentValue": 5.455,
       "previousValue": 5.411,
       "unit": "$/lb proxy",
       "actualDate": "2026-12-24",
       "direction": "up",
-      "change": 0.1025,
-      "changePercent": 1.89,
+      "change": 0.044,
+      "changePercent": 0.81,
       "signal": "positive",
       "score": 1,
       "meaning": "구리는 제조업·건설 수요와 경기 회복 기대를 반영하는 선행성 원자재입니다.",
       "positiveCondition": "상승 추세 또는 강한 수준",
       "neutralCondition": "횡보",
       "negativeCondition": "하락 추세",
-      "interpretation": "구리 가격 프록시 최신값은 5.5135입니다. 데이터 출처는 Yahoo Finance Copper Futures입니다. 이 값은 FRED PCOPPUSDM 실패 시 쓰는 구리 선물 기반 프록시입니다.",
+      "interpretation": "구리 가격 프록시 최신값은 5.4550입니다. 데이터 출처는 Yahoo Finance Copper Futures입니다. 이 값은 FRED PCOPPUSDM 실패 시 쓰는 구리 선물 기반 프록시입니다.",
       "marketReaction": "구리 프록시 상승은 제조업·건설 수요와 경기 회복 기대에 우호적일 수 있습니다. 단, 프록시는 방향 확인용으로 제한적으로 사용합니다.",
       "action": "구리 강세가 달러 약세·금리 안정과 함께 나타나면 산업재·소재·경기민감주 상대강도를 관찰합니다.",
       "statusNote": "proxy-auto-updated"
